@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>아트런 — Art Run</title>
+<link rel="stylesheet" href="css/main.css">
+<!--
+  네이버 지도 API. 기존 naver_map_preview.html 와 동일한 ncpKeyId 재사용.
+  로컬 테스트: 이 폴더에서 `python3 -m http.server 8000` 실행 후 http://localhost:8000 접속.
+-->
+<script src="https://oapi.map.naver.com/openapi/v3/maps.js?ncpKeyId=7bzc5dba8o"></script>
+</head>
+<body>
+<header class="app-header">
+  <a class="brand" href="#/home">🏃 ArtRun</a>
+  <nav class="nav">
+    <a class="nav-link" href="#/home" data-route="home">홈</a>
+    <a class="nav-link" href="#/chat" data-route="chat">코스 찾기</a>
+    <a class="nav-link" href="#/preview" data-route="preview">지도 미리보기</a>
+    <a class="nav-link" href="#/upload" data-route="upload">내 경로 업로드</a>
+  </nav>
+</header>
+<main id="page-root"></main>
+<script type="module" src="js/app.js?v=20260512-map-route"></script>
+</body>
+</html>

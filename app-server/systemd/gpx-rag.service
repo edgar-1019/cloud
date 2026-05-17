@@ -1,0 +1,13 @@
+[Unit]
+Description=ArtRun GPX RAG Service
+After=network.target
+
+[Service]
+User=ubuntu
+WorkingDirectory=/opt/artrun-rag/app-server/gpx-fastapi-mvp
+EnvironmentFile=/opt/artrun-rag/app-server/gpx-fastapi-mvp/.env
+ExecStart=/opt/artrun-rag/app-server/gpx-fastapi-mvp/.venv/bin/uvicorn rag_main:app --host 0.0.0.0 --port 8002
+Restart=always
+
+[Install]
+WantedBy=multi-user.target

@@ -1,0 +1,13 @@
+[Unit]
+Description=ArtRun CLOVA STT Proxy
+After=network.target
+
+[Service]
+User=ubuntu
+WorkingDirectory=/opt/artrun-web/web-server/web
+Environment=PORT=8002
+ExecStart=/usr/bin/node server/clova-proxy.mjs
+Restart=always
+
+[Install]
+WantedBy=multi-user.target
