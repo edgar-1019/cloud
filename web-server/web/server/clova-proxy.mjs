@@ -14,8 +14,8 @@
 
 import http from 'node:http';
 
-const KEY_ID = process.env.NCP_KEY_ID ?? 'clw7g3jibo';
-const KEY = process.env.NCP_KEY ?? 'jMJTVzXcSkkQAmSMgq1FLhjLNuYPk6KTlDwDuK6f';
+const KEY_ID = process.env.NCP_KEY_ID;
+const KEY = process.env.NCP_KEY;
 const PORT = Number(process.env.PORT) || 8002;
 const UPSTREAM = 'https://naveropenapi.apigw.ntruss.com/recog/v1/stt';
 
